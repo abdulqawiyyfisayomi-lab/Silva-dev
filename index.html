@@ -607,6 +607,9 @@
         border: 1px solid var(--line);
         background: #0d2544;
       }
+      .silvaflix-case {
+        margin-bottom: 30px;
+      }
       .case summary,
       .faq summary {
         cursor: pointer;
@@ -770,6 +773,29 @@
         height: auto;
         margin-top: -5.857%;
         max-width: 100%;
+      }
+      .silvaflix-preview {
+        position: relative;
+      }
+      .silvaflix-preview .silvaflix-earlier-discover {
+        position: absolute;
+        left: 3%;
+        bottom: 5%;
+        width: 40%;
+        margin: 0;
+        border: 2px solid #fff;
+        border-radius: 8px;
+        box-shadow: 0 12px 30px #000b;
+      }
+      .silvaflix-preview .silvaflix-profiles {
+        position: absolute;
+        right: 3%;
+        bottom: 5%;
+        width: 40%;
+        margin: 0;
+        border: 2px solid #fff;
+        border-radius: 8px;
+        box-shadow: 0 12px 30px #000b;
       }
       .cleaning-preview {
         overflow: hidden;
@@ -1462,10 +1488,23 @@
           </div>
           <article class="project">
             <div class="project-visual real-project">
-              <div class="real-shot">
+              <div class="real-shot silvaflix-preview">
                 <img
+                  class="silvaflix-discover"
+                  src="silvaflix-discover-preview.png"
+                  alt="SilvaFlix film discovery page showing a catalog of movies"
+                  loading="lazy"
+                />
+                <img
+                  class="silvaflix-earlier-discover"
                   src="Screenshot%20(218).png"
-                  alt="SilvaFlix film discovery page showing a catalog of movie posters"
+                  alt="Another view of SilvaFlix's movie catalog"
+                  loading="lazy"
+                />
+                <img
+                  class="silvaflix-profiles"
+                  src="silvaflix-profile-preview.png"
+                  alt="SilvaFlix profile chooser with profile cards"
                   loading="lazy"
                 />
               </div>
@@ -1474,11 +1513,19 @@
               <span class="eyebrow">Selected project / Film discovery</span>
               <h3>SilvaFlix</h3>
               <p>
-                A film discovery experience with a browsable catalog of movies,
-                genres and ratings.
+                SilvaFlix is a movie and series discovery website where users
+                can browse films, explore genres and categories, and watch
+                titles from their chosen profile. It supports kids profiles with
+                age appropriate content, anime and Nollywood collections, and
+                series organized by seasons and episodes. Users can also create
+                profiles, manage a watchlist, and find movies through search.
+                When you create account and confirm it in your gmail you will
+                have access to the website and you can explore the website and
+                watch movies and series.
               </p>
               <div class="tags">
-                <span>Movie discovery</span><span>Responsive UI</span>
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Supabase</span>
               </div>
               <a
                 class="text-link"
@@ -1489,6 +1536,33 @@
               >
             </div>
           </article>
+          <details class="case silvaflix-case">
+            <summary>Behind the build / SilvaFlix</summary>
+            <div class="case-body">
+              <div>
+                <h4>The brief</h4>
+                <p>
+                  Make it easy for visitors to discover films through a
+                  browsable catalog.
+                </p>
+              </div>
+              <div>
+                <h4>My contribution</h4>
+                <p>
+                  Built a responsive film discovery experience for browsing
+                  movie titles, genres and ratings.
+                </p>
+              </div>
+              <div>
+                <h4>Development focus</h4>
+                <p>
+                  Keep the catalog clear and easy to explore across screen
+                  sizes, with useful details to help visitors choose what to
+                  watch.
+                </p>
+              </div>
+            </div>
+          </details>
           <article class="project">
             <div class="project-visual real-project">
               <div class="real-shot">
